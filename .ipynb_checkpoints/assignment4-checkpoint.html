@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lab 4 — People (Semantic, Responsive Grid + Flex)</title>
+  <meta name="description" content="A multicolumn, accessible page recoding Wikipedia's 'Person' article. Uses CSS Grid for the 2D layout and Flexbox for the 1D nav list, with responsive reflow for tablet and mobile." />
+
+  <!-- Google Fonts: serif for headings, sans-serif for text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- External stylesheet (required by assignment) -->
+  <link rel="stylesheet" href="people.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="brand">
+      <h1>People</h1>
+      <p class="tagline">Semantic, accessible layout with Grid + Flex</p>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Primary">
+    <h2 class="sr-only">Primary Navigation</h2>
+    <ul class="nav-list">
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#personhood">Personhood</a></li>
+      <li><a href="#identity">Personal identity</a></li>
+      <li><a href="#development">Development</a></li>
+      <li><a href="#resources">Resources</a></li>
+    </ul>
+  </nav>
+
+  <aside class="aside-left" aria-label="Context">
+    <h2>Quick facts</h2>
+    <ul>
+      <li><strong>Topic:</strong> Person (philosophy, law)</li>
+      <li><strong>Plural:</strong> people / persons</li>
+      <li><strong>Key themes:</strong> personhood, identity</li>
+    </ul>
+
+    <h3>On this page</h3>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#personhood">Personhood</a></li>
+      <li><a href="#identity">Personal identity</a></li>
+      <li><a href="#development">Development of the concept</a></li>
+    </ol>
+  </aside>
+
+  <main id="main" class="site-main" role="main">
+    <article aria-labelledby="page-title">
+      <h1 id="page-title" class="sr-only">Person — Recoded Article</h1>
+
+      <section id="overview" aria-labelledby="h-overview">
+        <h2 id="h-overview">Overview</h2>
+        <p>
+          A person (pl.: people or persons, depending on context) is a being who has certain capacities or attributes such as reason, morality, consciousness or self-consciousness, and being a part of a culturally established form of social relations such as kinship, ownership of property, or legal responsibility.
+          The defining features of personhood differ widely among cultures and contexts. The plural form “people” can mean a nation or ethnic group; “persons” is common in philosophy and law.
+        </p>
+      </section>
+
+      <section id="personhood" aria-labelledby="h-personhood">
+        <h2 id="h-personhood">Personhood</h2>
+        <p>
+          Personhood is the status of being a person. Definitions vary across philosophy and law and intersect with citizenship, equality, and liberty. Debates historically concerned the personhood of women and enslaved people; present debates include fetal personhood, animal rights, and whether artificial intelligences or extraterrestrial life could be persons. Certain legal entities (e.g., corporations, states) are persons in law.
+        </p>
+      </section>
+
+      <section id="identity" aria-labelledby="h-identity">
+        <h2 id="h-identity">Personal identity</h2>
+        <p>
+          Personal identity asks what makes an individual the same person over time (diachronic identity) and which features characterize a person at one time (synchronic identity). Proposed accounts include bodily continuity, psychological continuity (memory, consciousness), the bundle theory, and views denying persisting selves.
+        </p>
+        <figure>
+          <img src="images/500px-Paul_Klee_WI_(In_Memoriam)_1938.jpg" alt="Paul Klee painting 'In Memoriam' (1938)">
+          <figcaption>Paul Klee, <em>In Memoriam</em> (1938). Source: Wikimedia Commons.</figcaption>
+        </figure>
+      </section>
+
+      <section id="development" aria-labelledby="h-development">
+        <h2 id="h-development">Development of the concept</h2>
+        <p>
+          In ancient Rome, <em>persona</em> (and Greek <em>prosopon</em>) referred to theatrical masks. The concept evolved in late antiquity’s Trinitarian and Christological debates (person vs. nature). Later accounts range from Boethius’ rational substance, Locke’s self-consciousness, and Kant’s moral “end in itself,” to contemporary animalism, constitution theory, and person-life views.
+        </p>
+        <figure>
+          <img src="images/MontreGousset001.jpg" alt="Antique gold pocket watch on a wooden surface">
+          <figcaption>Antique pocket watch. Source: Wikimedia Commons.</figcaption>
+        </figure>
+      </section>
+
+      <section id="resources" aria-labelledby="h-resources">
+        <h2 id="h-resources">Resources</h2>
+        <ul>
+          <li><a href="https://en.wikipedia.org/wiki/Person">Wikipedia: Person</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Personal_identity">Wikipedia: Personal identity</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <aside class="aside-right" aria-label="Notes">
+    <h2>Notes</h2>
+    <p>Host images locally and credit per the Wikimedia Commons license pages.</p>
+
+    <h3>Accessibility checklist</h3>
+    <ul>
+      <li>Headings are logical; no untitled sections</li>
+      <li>Skip link and visible focus states</li>
+      <li>Color-contrast tested with WAVE</li>
+      <li>ARIA labels for nav/landmarks</li>
+    </ul>
+  </aside>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>Content adapted from Wikipedia's <a href="https://en.wikipedia.org/wiki/Person">Person</a> article (CC BY‑SA 4.0). © 2025</p>
+  </footer>
+
+</body>
+</html>
